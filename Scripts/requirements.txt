@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+transformers
+torch
+datasets
+accelerate
+pandas
+google-generativeai
+gtts
+speechrecognition
+pydub
